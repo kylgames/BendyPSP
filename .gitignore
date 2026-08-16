@@ -1,0 +1,9 @@
+*.o
+*.elf
+*.prx
+*.SFO
+*.PBP
+*.map
+PARAM.SFO
+EBOOT.PBP
+BendyPSP
