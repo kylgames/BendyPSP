@@ -4,6 +4,7 @@ project(BendyPSP C)
 
 add_executable(${PROJECT_NAME}
     src/input.c
+    src/map.c
     src/main.c
 )
 
