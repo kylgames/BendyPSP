@@ -1,0 +1,7 @@
+build/
+*.elf
+*.prx
+*.pbp
+*.o
+*.d
+.DS_Store
